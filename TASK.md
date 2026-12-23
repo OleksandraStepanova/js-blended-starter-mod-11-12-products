@@ -40,7 +40,7 @@ const skip = (currentPage - 1) * 12;
 ### Тімлід
 
 1.  Створює командний репозиторій на основі шаблону:
-    https://github.com/GrygoriyChernish/blended_products.
+   (https://github.com/OleksandraStepanova/js-blended-starter-mod-11-12-products).
 2.  Додає всіх учасників команди до репозиторію як collaborators.
 3.  Налаштовує репозиторій:
     -   захищає гілку `main` від прямих push;
